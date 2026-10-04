@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Moustapha LO SAKHO (HELIXVI) — Administrateur Réseau &amp; Sécurité</title>
+  <meta name="description" content="Portfolio de Moustapha LO SAKHO (HELIXVI), diplômé en Administration et Sécurité des Réseaux (ESMT Dakar). Projets IDS/IPS, détection d'exfiltration DNS, SIEM. Disponible pour un stage ou un premier poste en support IT, réseau ou cybersécurité.">
+  <meta name="author" content="Moustapha LO SAKHO">
+  <meta name="theme-color" content="#0a0f14">
+
+  <link rel="canonical" href="https://helixvi.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Moustapha LO SAKHO — Administrateur Réseau &amp; Sécurité">
+  <meta property="og:description" content="Réseaux, systèmes et cybersécurité : projets IDS/IPS, détection d'exfiltration DNS, SIEM. Basé à Dakar, disponible pour un stage ou un premier poste.">
+  <meta property="og:url" content="https://helixvi.github.io/">
+  <meta property="og:image" content="https://helixvi.github.io/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Applique le thème avant le premier rendu pour éviter un flash -->
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (theme === 'light' || theme === 'dark') {
+        document.documentElement.setAttribute('data-theme', theme);
+      }
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="nav__logo" href="#accueil" aria-label="Retour en haut de page">
+        <span class="accent">&gt;_</span> helixvi
+      </a>
+
+      <nav class="nav__menu" id="nav-menu" aria-label="Navigation principale">
+        <a href="#a-propos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#experience">Expérience</a>
+        <a href="#formation">Formation</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Basculer entre thème sombre et thème clair">
+          <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        </button>
+        <button class="icon-btn nav__burger" id="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-menu">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="accueil">
+      <div class="container hero__inner">
+        <p class="hero__prompt"><span class="accent">helixvi@dakar</span>:~$ whoami</p>
+        <h1 class="hero__name">Moustapha LO SAKHO</h1>
+        <p class="hero__title" aria-label="Administrateur Réseau &amp; Sécurité">
+          <span id="typed" aria-hidden="true">Administrateur Réseau &amp; Sécurité</span><span class="cursor" aria-hidden="true"></span>
+        </p>
+        <p class="hero__tagline">
+          Je sécurise, supervise et dépanne les réseaux et les systèmes — de la détection d'intrusion au support des utilisateurs.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#projets">Voir mes projets</a>
+          <a class="btn btn--ghost" href="#contact">Me contacter</a>
+        </div>
+        <p class="hero__meta">
+          <span class="dot" aria-hidden="true"></span>
+          Ouvert aux opportunités : stage ou premier poste · Dakar, Sénégal
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ À PROPOS ============ -->
+    <section class="section" id="a-propos">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="accent">01.</span> À propos</h2>
+        <div class="about reveal">
+          <p>
+            Titulaire d'une <strong>Licence (Bac+3) en Administration et Sécurité des Réseaux</strong> à l'ESMT Dakar,
+            je suis connu en ligne sous le pseudo <strong>HELIXVI</strong>.
+            Mon terrain de jeu : les pare-feu, la détection d'intrusion et l'analyse de trafic, que je pratique
+            aussi en autodidacte dans des labs que je monte moi-même.
+          </p>
+          <p>
+            Actuellement <strong>stagiaire IT au Ministère de la Fonction Publique</strong>, j'y pratique la maintenance,
+            le support utilisateur, l'administration réseau et les tests d'intrusion.
+            Je recherche un <strong>stage ou un premier poste</strong> en support IT, administration réseau
+            ou cybersécurité, pour mettre ces compétences au service d'une équipe.
+          </p>
+        </div>
+        <ul class="facts reveal">
+          <li><span class="facts__value">3</span><span class="facts__label">expériences en support et administration IT</span></li>
+          <li><span class="facts__value">5 VMs</span><span class="facts__label">dans mon lab de détection d'intrusion</span></li>
+          <li><span class="facts__value">9</span><span class="facts__label">scénarios d'attaque rejoués et analysés</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ COMPÉTENCES ============ -->
+    <section class="section section--alt" id="competences">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="accent">02.</span> Compétences</h2>
+        <div class="skills">
+          <article class="card reveal">
+            <h3 class="card__title">Sécurité</h3>
+            <ul class="badges">
+              <li>Cisco ASA</li>
+              <li>pfSense</li>
+              <li>Wazuh</li>
+              <li>Suricata</li>
+              <li>Kerberos</li>
+              <li>Pentesting</li>
+              <li>Burp Suite</li>
+              <li>OWASP ZAP</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3 class="card__title">Réseaux</h3>
+            <ul class="badges">
+              <li>TCP/IP</li>
+              <li>VLAN</li>
+              <li>NAT</li>
+              <li>VPN</li>
+              <li>DHCP / DNS</li>
+              <li>ACL</li>
+              <li>Routeurs &amp; switchs Cisco</li>
+              <li>Câblage RJ45</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3 class="card__title">Systèmes</h3>
+            <ul class="badges">
+              <li>Linux (Ubuntu, Kali, Debian)</li>
+              <li>Windows Server</li>
+              <li>GLPI</li>
+              <li>Docker</li>
+              <li>VirtualBox</li>
+              <li>VMware</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3 class="card__title">Analyse / Monitoring</h3>
+            <ul class="badges">
+              <li>ELK Stack</li>
+              <li>Kibana</li>
+              <li>Wireshark</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3 class="card__title">Scripting &amp; données</h3>
+            <ul class="badges">
+              <li>Python</li>
+              <li>Bash</li>
+              <li>SQL</li>
+              <li>HTML</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3 class="card__title">En apprentissage</h3>
+            <ul class="badges badges--learning">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Angular</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETS ============ -->
+    <section class="section" id="projets">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="accent">03.</span> Projets</h2>
+        <div class="projects">
+
+          <article class="card project reveal">
+            <p class="project__tag">Mémoire de licence</p>
+            <h3 class="card__title">Détection de l'exfiltration de données par DNS</h3>
+            <p class="project__desc">
+              Étude du tunneling DNS comme canal d'exfiltration : mise en place d'un tunnel avec dnscat2,
+              analyse des trames dans Wireshark, puis écriture de règles Suricata pour détecter le trafic anormal.
+            </p>
+            <ul class="badges badges--small">
+              <li>dnscat2</li>
+              <li>Suricata</li>
+              <li>Wireshark</li>
+            </ul>
+          </article>
+
+          <article class="card project reveal">
+            <p class="project__tag">Lab personnel</p>
+            <h3 class="card__title">Lab IDS/IPS assisté par IA</h3>
+            <p class="project__desc">
+              Environnement de 5 VMs (Ubuntu, Kali) : Suricata et Wazuh pour la détection, complétés par un modèle
+              Random Forest pour classifier le trafic. 9 scénarios d'attaque rejoués, logs centralisés dans ELK
+              et visualisés dans des dashboards Kibana.
+            </p>
+            <ul class="badges badges--small">
+              <li>Suricata</li>
+              <li>Wazuh</li>
+              <li>Random Forest</li>
+              <li>ELK</li>
+              <li>Kibana</li>
+              <li>Kali</li>
+              <li>Ubuntu</li>
+            </ul>
+            <a class="project__link" href="https://github.com/HELIXVI/soc-lab-losakho" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.5 1.5-4.5-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+              Voir sur GitHub
+            </a>
+          </article>
+
+          <article class="card project reveal">
+            <p class="project__tag project__tag--wip">En cours</p>
+            <h3 class="card__title">Sécurisation des données d'une plateforme web par la cryptographie</h3>
+            <p class="project__desc">
+              Conception d'une couche de protection des données d'une application web : chiffrement des données
+              sensibles au repos et en transit, et gestion des clés. Projet en cours de réalisation.
+            </p>
+            <ul class="badges badges--small">
+              <li>Cryptographie</li>
+              <li>Sécurité web</li>
+            </ul>
+          </article>
+
+        </div>
+
+        <h3 class="subheading reveal">Autres réalisations</h3>
+        <div class="projects projects--compact">
+          <article class="card project reveal">
+            <p class="project__tag">Académique · 2024</p>
+            <h4 class="card__title">Laboratoires CCNA Security</h4>
+            <p class="project__desc">
+              Durcissement de routeurs et switchs Cisco : NAT, VPN, ACL, Port Security, DHCP Snooping, DAI,
+              Zone-Based Firewall et administration d'un pare-feu Cisco ASA.
+            </p>
+            <ul class="badges badges--small">
+              <li>Cisco ASA</li>
+              <li>ZBF</li>
+              <li>VPN</li>
+              <li>ACL</li>
+            </ul>
+          </article>
+          <article class="card project reveal">
+            <p class="project__tag">Académique · 2024</p>
+            <h4 class="card__title">Authentification centralisée Kerberos</h4>
+            <p class="project__desc">
+              Installation d'un KDC, « kerbérisation » de clients SSH et Apache, et synchronisation NTP
+              pour la validité des tickets.
+            </p>
+            <ul class="badges badges--small">
+              <li>Kerberos</li>
+              <li>SSH</li>
+              <li>Apache</li>
+              <li>NTP</li>
+            </ul>
+          </article>
+          <article class="card project reveal">
+            <p class="project__tag">Projet · 2024</p>
+            <h4 class="card__title">Système d'alarme réseau</h4>
+            <p class="project__desc">
+              Détection de mouvement par caméra IP avec Motion, et alertes automatiques par SMS, appel
+              et e-mail via Asterisk en cas d'intrusion.
+            </p>
+            <ul class="badges badges--small">
+              <li>Motion</li>
+              <li>Asterisk</li>
+              <li>Linux</li>
+            </ul>
+          </article>
+          <article class="card project reveal">
+            <p class="project__tag">Académique · 2023–2024</p>
+            <h4 class="card__title">Pare-feu pfSense &amp; e-mails chiffrés</h4>
+            <p class="project__desc">
+              Déploiement de pfSense (NAT, filtrage, VLAN, supervision du trafic) et chiffrement des e-mails
+              avec OpenPGP et Thunderbird.
+            </p>
+            <ul class="badges badges--small">
+              <li>pfSense</li>
+              <li>VLAN</li>
+              <li>OpenPGP</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPÉRIENCE ============ -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="accent">04.</span> Expérience</h2>
+        <ol class="timeline">
+          <li class="timeline__item timeline__item--current reveal">
+            <p class="timeline__date">Juillet 2026 – Aujourd'hui</p>
+            <h3 class="card__title">Stagiaire IT</h3>
+            <p class="timeline__place">Ministère de la Fonction Publique, du Travail et de la Réforme du Service Public</p>
+            <ul class="timeline__tasks">
+              <li>Maintenance informatique et support utilisateur (PC, imprimantes)</li>
+              <li>Audit IT et supervision du réseau ; identification des ports actifs sur routeurs et switchs</li>
+              <li>Administration et maintenance de serveurs Windows Server</li>
+              <li>Gestion du parc informatique avec GLPI</li>
+              <li>Configuration de routeurs, postes de travail et sertissage de câbles RJ45</li>
+              <li>Tests d'intrusion (pentesting)</li>
+            </ul>
+          </li>
+          <li class="timeline__item reveal">
+            <p class="timeline__date">Nov. 2024 – Mars 2025</p>
+            <h3 class="card__title">Assistant technique</h3>
+            <p class="timeline__place">Service Visa Voyage</p>
+            <ul class="timeline__tasks">
+              <li>Support technique aux utilisateurs et gestion de la billetterie</li>
+              <li>Installation et configuration de postes clients</li>
+              <li>Diagnostic et résolution de pannes matérielles et logicielles</li>
+            </ul>
+          </li>
+          <li class="timeline__item reveal">
+            <p class="timeline__date">Oct. – Nov. 2024</p>
+            <h3 class="card__title">Stagiaire IT</h3>
+            <p class="timeline__place">Conseil Départemental de Ziguinchor</p>
+            <ul class="timeline__tasks">
+              <li>Assistance aux utilisateurs sur les outils bureautiques</li>
+              <li>Diagnostic réseau et configuration de postes de travail</li>
+              <li>Configuration et maintenance de serveurs</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ FORMATION ============ -->
+    <section class="section" id="formation">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="accent">05.</span> Formation</h2>
+        <div class="education">
+          <article class="card reveal">
+            <p class="project__tag">2024 – 2025 · Diplôme obtenu</p>
+            <h3 class="card__title">Licence 3 — Administration &amp; Sécurité des Réseaux</h3>
+            <p class="project__desc">ESMT Dakar. Spécialisation en sécurité des systèmes et des réseaux.</p>
+          </article>
+          <article class="card reveal">
+            <p class="project__tag">2023 – 2024 · Préparation</p>
+            <h3 class="card__title">CompTIA Security+ (SY0-701)</h3>
+            <p class="project__desc">GOMYCODE. Préparation à la certification internationale en cybersécurité.</p>
+          </article>
+          <article class="card reveal">
+            <p class="project__tag project__tag--wip">6 modules sur 8</p>
+            <h3 class="card__title">Google Cybersecurity Certificate</h3>
+            <p class="project__desc">Coursera. Fondamentaux de la cybersécurité : risques, réseaux, Linux, SQL, détection.</p>
+          </article>
+        </div>
+        <p class="langs reveal">
+          <span class="accent">Langues :</span> Français (courant) · Anglais (intermédiaire)
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="accent">06.</span> Contact</h2>
+        <p class="contact__intro reveal">
+          Une opportunité de stage ou de premier poste, une question sur un projet ? Écrivez-moi, je réponds rapidement.
+        </p>
+
+        <ul class="contact__list reveal">
+          <li>
+            <a class="contact__item" href="mailto:moustaphalosakho@gmail.com">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <span><span class="contact__label">Email</span>moustaphalosakho@gmail.com</span>
+            </a>
+          </li>
+          <li>
+            <a class="contact__item" href="https://www.linkedin.com/in/moustapha-lo-sakho-a7bb55214" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-5m0 2a2 2 0 0 1 4 0v3"/></svg>
+              <span><span class="contact__label">LinkedIn</span>Moustapha LO SAKHO</span>
+            </a>
+          </li>
+          <li>
+            <a class="contact__item" href="https://github.com/HELIXVI" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.5 1.5-4.5-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+              <span><span class="contact__label">GitHub</span>github.com/HELIXVI</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="reveal">
+          <a class="btn btn--primary" href="cv.pdf" download="CV-Moustapha-LO-SAKHO.pdf">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg>
+            Télécharger mon CV
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Moustapha LO SAKHO · HELIXVI — Dakar, Sénégal</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
